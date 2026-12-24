@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Runtime data: database and uploaded scans
+backend/data/
+backend/artifacts/
+artifacts/SCN-*/
+# Raw dataset clone
+data/

@@ -1,0 +1,25 @@
+services:
+  backend:
+    build: ./backend
+    container_name: neurolens-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./data/neurolens.db
+      - ARTIFACT_DIR=/app/artifacts
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - ./backend/data:/app/data
+      - ./artifacts:/app/artifacts
+    restart: unless-stopped
+
+  frontend:
+    image: nginx:alpine
+    container_name: neurolens-frontend
+    ports:
+      - "3000:80"
+    volumes:
+      - ./frontend:/usr/share/nginx/html:ro
+    depends_on:
+      - backend
+    restart: unless-stopped

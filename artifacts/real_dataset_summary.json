@@ -1,0 +1,271 @@
+{
+  "repo_url": "https://github.com/Sanvitha174/Mars-Shot-X-Dataset-/tree/main",
+  "total_raw_files": 5712,
+  "raw_class_counts": {
+    "glioma": 1321,
+    "meningioma": 1339,
+    "notumor": 1595,
+    "pituitary": 1457
+  },
+  "unique_clean_images": 5521,
+  "unique_class_counts": {
+    "glioma": 1321,
+    "meningioma": 1333,
+    "notumor": 1422,
+    "pituitary": 1445
+  },
+  "duplicate_groups": 148,
+  "redundant_duplicate_files": 191,
+  "cross_class_hash_conflicts": 0,
+  "license_present": false,
+  "readme_present": false,
+  "patient_ids_present": false,
+  "split_counts": {
+    "train": 3864,
+    "val": 828,
+    "test": 829
+  },
+  "hash_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "model": "HistGradientBoostingClassifier (2D MRI descriptors: intensity, hemispheric asymmetry, spatial grid, Sobel edges)",
+  "val_best_f1_threshold": 0.8,
+  "test_roc_auc": 0.9983,
+  "test_auprc": 0.9994,
+  "test_brier": 0.0157,
+  "test_at_055": {
+    "threshold": 0.55,
+    "tp": 604,
+    "fp": 7,
+    "fn": 11,
+    "tn": 207,
+    "sensitivity": 0.9821,
+    "specificity": 0.9673,
+    "precision": 0.9885,
+    "f1": 0.9853
+  },
+  "test_at_040": {
+    "threshold": 0.4,
+    "tp": 607,
+    "fp": 7,
+    "fn": 8,
+    "tn": 207,
+    "sensitivity": 0.987,
+    "specificity": 0.9673,
+    "precision": 0.9886,
+    "f1": 0.9878
+  },
+  "test_at_best_val": {
+    "threshold": 0.8,
+    "tp": 602,
+    "fp": 5,
+    "fn": 13,
+    "tn": 209,
+    "sensitivity": 0.9789,
+    "specificity": 0.9766,
+    "precision": 0.9918,
+    "f1": 0.9853
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.1,
+      "tp": 611,
+      "fp": 9,
+      "fn": 4,
+      "tn": 205,
+      "sensitivity": 0.9935,
+      "specificity": 0.9579,
+      "precision": 0.9855,
+      "f1": 0.9895
+    },
+    {
+      "threshold": 0.15,
+      "tp": 611,
+      "fp": 8,
+      "fn": 4,
+      "tn": 206,
+      "sensitivity": 0.9935,
+      "specificity": 0.9626,
+      "precision": 0.9871,
+      "f1": 0.9903
+    },
+    {
+      "threshold": 0.2,
+      "tp": 610,
+      "fp": 8,
+      "fn": 5,
+      "tn": 206,
+      "sensitivity": 0.9919,
+      "specificity": 0.9626,
+      "precision": 0.9871,
+      "f1": 0.9895
+    },
+    {
+      "threshold": 0.25,
+      "tp": 609,
+      "fp": 8,
+      "fn": 6,
+      "tn": 206,
+      "sensitivity": 0.9902,
+      "specificity": 0.9626,
+      "precision": 0.987,
+      "f1": 0.9886
+    },
+    {
+      "threshold": 0.3,
+      "tp": 608,
+      "fp": 8,
+      "fn": 7,
+      "tn": 206,
+      "sensitivity": 0.9886,
+      "specificity": 0.9626,
+      "precision": 0.987,
+      "f1": 0.9878
+    },
+    {
+      "threshold": 0.35,
+      "tp": 608,
+      "fp": 8,
+      "fn": 7,
+      "tn": 206,
+      "sensitivity": 0.9886,
+      "specificity": 0.9626,
+      "precision": 0.987,
+      "f1": 0.9878
+    },
+    {
+      "threshold": 0.4,
+      "tp": 607,
+      "fp": 7,
+      "fn": 8,
+      "tn": 207,
+      "sensitivity": 0.987,
+      "specificity": 0.9673,
+      "precision": 0.9886,
+      "f1": 0.9878
+    },
+    {
+      "threshold": 0.45,
+      "tp": 606,
+      "fp": 7,
+      "fn": 9,
+      "tn": 207,
+      "sensitivity": 0.9854,
+      "specificity": 0.9673,
+      "precision": 0.9886,
+      "f1": 0.987
+    },
+    {
+      "threshold": 0.5,
+      "tp": 604,
+      "fp": 7,
+      "fn": 11,
+      "tn": 207,
+      "sensitivity": 0.9821,
+      "specificity": 0.9673,
+      "precision": 0.9885,
+      "f1": 0.9853
+    },
+    {
+      "threshold": 0.55,
+      "tp": 604,
+      "fp": 7,
+      "fn": 11,
+      "tn": 207,
+      "sensitivity": 0.9821,
+      "specificity": 0.9673,
+      "precision": 0.9885,
+      "f1": 0.9853
+    },
+    {
+      "threshold": 0.6,
+      "tp": 604,
+      "fp": 6,
+      "fn": 11,
+      "tn": 208,
+      "sensitivity": 0.9821,
+      "specificity": 0.972,
+      "precision": 0.9902,
+      "f1": 0.9861
+    },
+    {
+      "threshold": 0.65,
+      "tp": 603,
+      "fp": 6,
+      "fn": 12,
+      "tn": 208,
+      "sensitivity": 0.9805,
+      "specificity": 0.972,
+      "precision": 0.9901,
+      "f1": 0.9853
+    },
+    {
+      "threshold": 0.7,
+      "tp": 603,
+      "fp": 6,
+      "fn": 12,
+      "tn": 208,
+      "sensitivity": 0.9805,
+      "specificity": 0.972,
+      "precision": 0.9901,
+      "f1": 0.9853
+    },
+    {
+      "threshold": 0.75,
+      "tp": 603,
+      "fp": 6,
+      "fn": 12,
+      "tn": 208,
+      "sensitivity": 0.9805,
+      "specificity": 0.972,
+      "precision": 0.9901,
+      "f1": 0.9853
+    },
+    {
+      "threshold": 0.8,
+      "tp": 602,
+      "fp": 5,
+      "fn": 13,
+      "tn": 209,
+      "sensitivity": 0.9789,
+      "specificity": 0.9766,
+      "precision": 0.9918,
+      "f1": 0.9853
+    },
+    {
+      "threshold": 0.85,
+      "tp": 601,
+      "fp": 5,
+      "fn": 14,
+      "tn": 209,
+      "sensitivity": 0.9772,
+      "specificity": 0.9766,
+      "precision": 0.9917,
+      "f1": 0.9844
+    },
+    {
+      "threshold": 0.9,
+      "tp": 600,
+      "fp": 5,
+      "fn": 15,
+      "tn": 209,
+      "sensitivity": 0.9756,
+      "specificity": 0.9766,
+      "precision": 0.9917,
+      "f1": 0.9836
+    },
+    {
+      "threshold": 0.95,
+      "tp": 596,
+      "fp": 4,
+      "fn": 19,
+      "tn": 210,
+      "sensitivity": 0.9691,
+      "specificity": 0.9813,
+      "precision": 0.9933,
+      "f1": 0.9811
+    }
+  ]
+}
